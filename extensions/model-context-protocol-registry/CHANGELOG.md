@@ -1,5 +1,21 @@
 # Model Context Protocol Registry Changelog
 
+## [Add Global Database MCP Server] - 2026-12-08
+
+- Add Global Database to the official registry: company search and verification, KYB (officers, shareholders, UBOs, group structure), filed financials, people search and B2B prospecting from 400+ official company registries. Hosted Streamable HTTP server at https://mcp.globaldatabase.com/mcp with OAuth 2.1 sign-in (PKCE, dynamic client registration), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
+## [Add PostSyncer MCP Server] - 2026-12-08
+
+- Add PostSyncer to the official registry: write, schedule and publish social media posts to 14 networks, reply to comments and Google reviews, and read analytics from your AI assistant. Hosted Streamable HTTP server at https://postsyncer.com/mcp with OAuth sign-in or an API key sent as a Bearer token, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
+## [Add four Creafex Lab MCP servers] - 2026-12-08
+
+- Add SimplePost, Simple Muscle, Simple Photo Gallery, and SimpleListen to the official registry. Each uses hosted Streamable HTTP with per-user OAuth, a native Raycast connection, and an `mcp-remote` fallback for other clients.
+
+## [Add SummitScribe MCP Server] - 2026-12-08
+
+- Add SummitScribe, a hosted read-only MCP server for searching meeting notes, transcripts and action items. It connects over HTTP with OAuth sign-in.
+
 ## [Add Fluxmail MCP Server] - 2026-12-07
 
 - Add Fluxmail to the official registry: search, read, draft, send and organize email across Gmail, Outlook and IMAP mailboxes, with the mailboxes and permissions you choose. Hosted Streamable HTTP server at https://cloud.fluxmail.ai/mcp with OAuth 2.1 sign-in (dynamic client registration and PKCE), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.

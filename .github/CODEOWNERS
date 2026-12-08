@@ -681,7 +681,7 @@
 /extensions/cursor-agents                                           @thomaspaulmann @samuelkraft @pernielsentikaer @peduarte @ridemountainpig @hadihassan04
 /extensions/cursor-costs                                            @shadeov @ridemountainpig
 /extensions/cursor-directory                                        @escwxyz @LitoMore
-/extensions/cursor-recent-projects                                  @degouville @pernielsentikaer @escwxyz @LitoMore @michalzuch @NirRosh @alexi-build @iloveitaly @Roronoa-Zoroo @hadihassan04
+/extensions/cursor-recent-projects                                  @degouville @pernielsentikaer @escwxyz @LitoMore @michalzuch @NirRosh @alexi-build @iloveitaly @Roronoa-Zoroo @hadihassan04 @radouane-tamouss
 /extensions/cursors                                                 @andreasstorm @pernielsentikaer @chrismessina
 /extensions/curto-io-url-shortener                                  @birobirobiro
 /extensions/cushn                                                   @anuarshaidenov
@@ -1121,6 +1121,7 @@
 /extensions/fotcast                                                 @fcarysnyder
 /extensions/fotmob                                                  @sonla58 @j3lte @Antitoxic9639 @Guztaver @pernielsentikaer
 /extensions/foundry-cast-cli                                        @merklefruit
+/extensions/foxapis                                                 @OsakaSaul
 /extensions/foxhop                                                  @kud
 /extensions/frame-crop                                              @jsheffers
 /extensions/framecraft                                              @stardryjun
@@ -1434,6 +1435,7 @@
 /extensions/idonthavespotify                                        @sjdonado @ridemountainpig @0xdhrv
 /extensions/ifanr                                                   @madcodelife
 /extensions/ihosts                                                  @404J @amarbunty
+/extensions/ikas                                                    @merttopuz
 /extensions/ilovepdf                                                @MohamedK1 @ridemountainpig
 /extensions/image-base64                                            @vitorLostadaC
 /extensions/image-diff-checker                                      @yasuhiro-yamamoto
@@ -1478,7 +1480,7 @@
 /extensions/instabox-manager                                        @ridemountainpig
 /extensions/instagram-media-downloader                              @ridemountainpig @chrismessina
 /extensions/install-fonts                                           @sharksharkco
-/extensions/installed-extensions                                    @pernielsentikaer @erics118 @tonka3000 @LitoMore @ridemountainpig @xmok @gfazioli @tofrankie
+/extensions/installed-extensions                                    @pernielsentikaer @erics118 @tonka3000 @LitoMore @ridemountainpig @xmok @gfazioli @tofrankie @alexi-build
 /extensions/instant-domain-search                                   @astoilkov @astoilkov
 /extensions/instapaper                                              @akasuv
 /extensions/integrations-sh                                         @0xdhrv
@@ -2021,6 +2023,7 @@
 /extensions/music-timer                                             @JulienLacr0ix
 /extensions/musicbrainz                                             @mike182uk
 /extensions/musicthread                                             @ChucKN0risK
+/extensions/musou                                                   @RichRozza
 /extensions/must                                                    @eggsy @xmok
 /extensions/mute-microphone                                         @quentin23soleil @iamyeizi @aliaksandrZh @thewinger @esershnr
 /extensions/mutedeck                                                @smitmartijn @chadrwalters
@@ -3396,7 +3399,7 @@
 /extensions/twitch-logs                                             @Aayush9029
 /extensions/twitter                                                 @tonka3000 @peduarte @xmok @0xdhrv
 /extensions/twitter-trendscast                                      @pradeepb28
-/extensions/twitter-video-downloader                                @kaanrkaraman
+/extensions/twitter-video-downloader                                @kaanrkaraman @YunosukeYoshino
 /extensions/two-factor-authentication-code-generator                @cjdenio @97albertus @LitoMore @cristiangrojas @xmok @0xdhrv
 /extensions/twos                                                    @ekafyi @ekafyi @ridemountainpig @timkelty
 /extensions/txtodo                                                  @nx-alejandrolacasa
@@ -3679,6 +3682,7 @@
 /extensions/wsl-manager                                             @LukeKappa
 /extensions/wu-bi-bian-ma                                           @anyerqi
 /extensions/wu-editor                                               @farshed
+/extensions/x-search                                                @raulgg
 /extensions/xbox-friends                                            @maxpaolucci
 /extensions/xcode                                                   @SvenTiigi @qeude @oliverepper @3llomi @ridemountainpig @josdyr @nhojb
 /extensions/xcode-cloud                                             @yuta24
@@ -3709,6 +3713,7 @@
 /extensions/year-in-progress                                        @thomaspaulmann @anothertempore @akshykhade @teemusuvinen @0xdhrv
 /extensions/yerd                                                    @kylekanderson
 /extensions/yield-calculator                                        @Decryptu
+/extensions/yogurt                                                  @brownrout
 /extensions/yoink                                                   @koinzhang
 /extensions/yomicast                                                @matchai
 /extensions/yopass                                                  @ricoberger @xmok

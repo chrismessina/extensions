@@ -8,6 +8,97 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "global-database",
+    title: "Global Database",
+    description:
+      "Company data from 400+ official company registries for your AI assistant: search and verify companies, KYB checks (officers, shareholders, ultimate beneficial owners, group structure), filed financials, people search and B2B prospect lists. Official server run by Global Database. Hosted Streamable HTTP server at https://mcp.globaldatabase.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration), no API key in the configuration. A Global Database account is required (free sign-up available).",
+    icon: "https://raw.githubusercontent.com/global-database/mcp-server/main/logo.png",
+    homepage: "https://mcp.globaldatabase.com",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.globaldatabase.com/mcp"],
+    },
+    remoteUrl: "https://mcp.globaldatabase.com/mcp",
+  },
+  {
+    name: "postsyncer",
+    title: "PostSyncer",
+    description:
+      "Write, schedule and publish social media posts from your AI assistant: posts in your brand's voice for 14 networks (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business Profile and more), replies to comments and Google reviews, and post and account analytics. Official server run by PostSyncer. Hosted Streamable HTTP server at https://postsyncer.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth sign-in, or an API key from Settings → API sent as a Bearer token. A PostSyncer account is required (free plan available).",
+    icon: "https://postsyncer.com/apple-touch-icon.png",
+    homepage: "https://postsyncer.com/mcp-social-media",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://postsyncer.com/mcp"],
+    },
+    remoteUrl: "https://postsyncer.com/mcp",
+  },
+  {
+    name: "simplepost",
+    title: "SimplePost",
+    description:
+      "Preview, draft, and schedule posts across connected social accounts. Hosted Streamable HTTP with direct connection in Raycast and an mcp-remote fallback for other clients. Sign in with your SimplePost account.",
+    icon: getFavicon("https://simplepost.social"),
+    homepage: "https://docs.simplepost.social/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://app.simplepost.social/mcp"],
+    },
+    remoteUrl: "https://app.simplepost.social/mcp",
+  },
+  {
+    name: "simple-muscle",
+    title: "Simple Muscle",
+    description:
+      "Create strength plans and use logged workouts to adapt your training. Hosted Streamable HTTP with direct connection in Raycast and an mcp-remote fallback for other clients. Sign in with your Simple Muscle account.",
+    icon: getFavicon("https://simplemuscle.ai"),
+    homepage: "https://simplemuscle.ai/connect",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://api.simplemuscle.ai/mcp"],
+    },
+    remoteUrl: "https://api.simplemuscle.ai/mcp",
+  },
+  {
+    name: "simple-photo-gallery",
+    title: "Simple Photo Gallery",
+    description:
+      "Organize photos and videos into galleries and publish reviewed photo stories. Hosted Streamable HTTP with direct connection in Raycast and an mcp-remote fallback for other clients. Sign in with your Simple Photo Gallery account.",
+    icon: getFavicon("https://simple.photo"),
+    homepage: "https://simple.photo/connect-ai/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://app.simple.photo/api/mcp"],
+    },
+    remoteUrl: "https://app.simple.photo/api/mcp",
+  },
+  {
+    name: "simplelisten",
+    title: "SimpleListen",
+    description:
+      "Turn articles, notes, and AI answers into episodes in a personal podcast feed. Hosted Streamable HTTP with direct connection in Raycast and an mcp-remote fallback for other clients. Sign in with your SimpleListen account.",
+    icon: getFavicon("https://simplelisten.com"),
+    homepage: "https://simplelisten.com/listen-to-chatgpt",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://simplelisten.com/mcp"],
+    },
+    remoteUrl: "https://simplelisten.com/mcp",
+  },
+  {
+    name: "summitscribe",
+    title: "SummitScribe",
+    description:
+      "Search your SummitScribe meeting notes, transcripts and action items. Ask what was decided, quote the transcript, and list open action items. Every tool is read-only; sign in with OAuth.",
+    icon: "https://summitscribe.app/web-app-manifest-512x512.png",
+    homepage: "https://summitscribe.app/developers/agents",
+    remoteUrl: "https://summitscribe.app/api/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://summitscribe.app/api/mcp"],
+    },
+  },
+  {
     name: "fluxmail",
     title: "Fluxmail",
     description:
