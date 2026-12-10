@@ -8,6 +8,32 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "replyless",
+    title: "Replyless",
+    description:
+      "Your Gmail, Google Workspace, Outlook, Microsoft 365, Zoho Mail and IMAP email, official server run by Replyless. Nine tools: list mailboxes, search every folder (from:, to:, subject:, label:, in:, has:attachment, is:unread), list recent emails, read an email or a whole conversation, save drafts and threaded replies to Replyless Drafts for review, tidy up to 25 emails at a time (read/unread, star, archive, done, spam, trash, restore; synced back to the provider) and send email when you ask. Hosted Streamable HTTP server with OAuth 2.1 sign-in (dynamic client registration); a Replyless account with a connected mailbox is required, and you can start a 7-day free trial in the sign-in window. Raycast connects directly over HTTP; other clients use the local mcp-remote proxy, which requires Node.js.",
+    icon: "https://www.replyless.ai/app-icon-mac.png",
+    homepage: "https://www.replyless.ai/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.replyless.ai/mcp"],
+    },
+    remoteUrl: "https://mcp.replyless.ai/mcp",
+  },
+  {
+    name: "mimetic",
+    title: "Mimetic",
+    description:
+      "Growth data for websites and Shopify stores you own. Run a site audit and get prioritized findings, query GA4, Search Console and Google Ads, see where visitors get stuck from session recordings, and read A/B test results. Official server run by Mimetic. Hosted Streamable HTTP server at https://mcp.trymimetic.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE and dynamic client registration), no API key to paste. A Mimetic account is required.",
+    icon: "https://trymimetic.com/static/images/logo.png",
+    homepage: "https://trymimetic.com/docs/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.trymimetic.com/mcp"],
+    },
+    remoteUrl: "https://mcp.trymimetic.com/mcp",
+  },
+  {
     name: "node4",
     title: "Node4",
     description:
