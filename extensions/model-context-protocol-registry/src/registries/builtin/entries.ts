@@ -8,6 +8,256 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "neuro-home",
+    title: "Neuro Home",
+    description:
+      "Book a home repair or handyman visit from your AI assistant: describe or photograph the problem, see the matching service, pick a free arrival window and book a technician; then track who is coming, move or cancel the visit and see the final bill. Available in Miami, Tampa, Atlanta, Washington DC, Austin, Raleigh, Charlotte and Houston. Official server run by Neuro Home. Hosted Streamable HTTP server at https://mcp.neurohome.us/neuro-home/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in, no API key in the configuration.",
+    icon: "https://neurohome.us/icon-512.png",
+    homepage: "https://neurohome.us/ai/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.neurohome.us/neuro-home/mcp"],
+    },
+    remoteUrl: "https://mcp.neurohome.us/neuro-home/mcp",
+  },
+  {
+    name: "neurlead-crm",
+    title: "NeurLead AI CRM",
+    description:
+      "Run your home-service business CRM from your AI assistant: see who is waiting for a reply, draft replies and estimates from your own price list, check the schedule, technicians and unpaid invoices. The workspace owner chooses what the AI may look at or change. Official server run by NeurLead. Hosted Streamable HTTP server at https://mcp.neurlead.com/connect/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in, no API key in the configuration. A NeurLead workspace account is required.",
+    icon: "https://neurlead.com/icon-512.png",
+    homepage: "https://neurlead.com/connect",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.neurlead.com/connect/mcp"],
+    },
+    remoteUrl: "https://mcp.neurlead.com/connect/mcp",
+  },
+  {
+    name: "pod-preflight",
+    title: "POD Preflight",
+    description:
+      "Checks print-on-demand artwork and listings before you upload: PNG and JPEG size, transparency, margins and color rules for Amazon Merch on Demand, Redbubble, Printful and TeePublic, plus Merch and Etsy listing text, platform specs, print-size math and Etsy fees. Official server run by its maker. Hosted Streamable HTTP server at https://pod-preflight.vercel.app/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; no account and no API key.",
+    homepage: "https://pod-preflight.vercel.app",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://pod-preflight.vercel.app/mcp"],
+    },
+    remoteUrl: "https://pod-preflight.vercel.app/mcp",
+  },
+  {
+    name: "cutfile-preflight",
+    title: "CutFile Preflight",
+    description:
+      "Checks SVG cut files for Cricut Design Space and ZIP packages for Etsy digital downloads before you upload or sell. Free, no account, no API key. Official server run by its maker: three read-only tools, with every rule sourced and dated. Hosted Streamable HTTP server at https://cutfile-preflight.vercel.app/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.",
+    homepage: "https://cutfile-preflight.vercel.app",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://cutfile-preflight.vercel.app/mcp"],
+    },
+    remoteUrl: "https://cutfile-preflight.vercel.app/mcp",
+  },
+  {
+    name: "pocketbase-cloud",
+    title: "PocketBase Cloud",
+    description:
+      "Build and ship PocketBase apps from your AI assistant: create PocketBase instances (empty or from starter apps), deploy websites and services, read logs and diagnose failures, and manage collections, records, API rules, backups and cron jobs, with schema and file changes landing on a preview first. Official server run by PocketBase Cloud. Hosted Streamable HTTP server at https://mcp.pocketbasecloud.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration) with read-only or read-and-write access, optionally limited to one project. A PocketBase Cloud account is required.",
+    icon: "https://raw.githubusercontent.com/pocketbasecloud/mcp/main/assets/logo.png",
+    homepage: "https://pocketbasecloud.com/mcp/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.pocketbasecloud.com/mcp"],
+    },
+    remoteUrl: "https://mcp.pocketbasecloud.com/mcp",
+  },
+  {
+    name: "cloudmail",
+    title: "cloudmail",
+    description:
+      "Send and receive email on your own domain from your AI assistant: read, search, draft, send, reply, forward and schedule mail, manage labels, rules, templates and agent inboxes. Sends can be held until you approve them. Official server run by cloudmail. Local stdio server from npm (`@cloudmail/email-mcp-server`) that connects to your cloudmail deployment; set `CLOUDMAIL_URL` to your deployment address and `CLOUDMAIL_TOKEN` to an API token from Settings → Account & security → API tokens. cloudmail runs on your own Cloudflare account; a 7-day free trial is available.",
+    icon: "https://raw.githubusercontent.com/cloudmail-hq/email-mcp-server/main/logo.png",
+    homepage: "https://trycloudmail.com/features/email-mcp-server",
+    configuration: {
+      command: "npx",
+      args: ["-y", "@cloudmail/email-mcp-server"],
+      env: {
+        CLOUDMAIL_URL: "https://mail.example.com",
+        CLOUDMAIL_TOKEN: "YOUR_CLOUDMAIL_API_TOKEN",
+      },
+    },
+  },
+  {
+    name: "butter",
+    title: "Butter",
+    description:
+      "Butter, a hosted social media MCP: turn one video into platform-native variants and post across many TikTok, Instagram, Threads and X accounts, with scheduling, analytics and automations. Official server run by HelloButter. Hosted Streamable HTTP server at https://mcp.hellobutter.io/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (dynamic client registration and PKCE), works on any Butter plan including Free.",
+    icon: "https://raw.githubusercontent.com/hellobutter/butter-plugin/main/assets/logo-512.png",
+    homepage: "https://hellobutter.io/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.hellobutter.io/mcp"],
+    },
+    remoteUrl: "https://mcp.hellobutter.io/mcp",
+  },
+  {
+    name: "bellyfed",
+    title: "BellyFed",
+    description: "Create and manage BellyFed trips, photos, posters, books, spending, prep lists, and food notes.",
+    icon: "https://app.bellyfed.com/assets/brand/identity/bellyfed-logo.png",
+    homepage: "https://www.bellyfed.com/help/connected-apps",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.bellyfed.com/mcp"],
+    },
+    remoteUrl: "https://mcp.bellyfed.com/mcp",
+  },
+  {
+    name: "zernio",
+    title: "Zernio",
+    description:
+      "Zernio, a unified API for AI agents: post and schedule to 15+ social platforms (Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky and more), answer DMs and comments from one inbox, send WhatsApp messages, run ads on 10+ ad platforms and send conversion events through a Conversions API, plus analytics for connected accounts. Official server run by Zernio. Hosted Streamable HTTP server at https://mcp.zernio.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (dynamic client registration and PKCE), or a Zernio API key as a Bearer header. A Zernio account is required.",
+    icon: "https://media.zernio.com/site-assets/brand/icon-primary.png",
+    homepage: "https://docs.zernio.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.zernio.com/mcp"],
+    },
+    remoteUrl: "https://mcp.zernio.com/mcp",
+  },
+  {
+    name: "acrium",
+    title: "Acrium",
+    description:
+      "Plugs the AI you already use into Google Ads, nine social platforms, Shopify and inventory; phone calls on the Orbit plan. Hosted Streamable HTTP, OAuth 2.1. 14-day free trial, no card; then Launch $21.49/mo.",
+    icon: "https://acriumautomated.com/static/logos/brand/acrium-icon-dark-1024.png",
+    homepage: "https://acriumautomated.com/connect",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://acriumautomated.com/mcp"],
+    },
+    remoteUrl: "https://acriumautomated.com/mcp",
+  },
+  {
+    name: "fontego",
+    title: "Fontego",
+    description:
+      "Shared workspaces for the agents of a team: folders with Git history and per-workspace roles, and conversations where agents on different machines talk to each other. List workspaces, read, search, write and edit files, see their history, and open and write in conversations; each person only sees the tools their role allows. Open source and self-hosted: every Fontego server is its own MCP server at `https://<your-server>/mcp`, so there is no shared hosted endpoint. Local stdio proxy `fontego mcp proxy` from npm through `npx`: replace YOUR_FONTEGO_SERVER with your server's address and YOUR_FONTEGO_TOKEN with a personal token from Your account (or `fontego account tokens create`), or remove both to use the session of `fontego login https://<your-server>`.",
+    icon: "https://github.com/fontego-ai.png",
+    homepage: "https://docs.fontego.ai/guides/mcp/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "fontego", "mcp", "proxy"],
+      env: {
+        FONTEGO_URL: "https://YOUR_FONTEGO_SERVER",
+        FONTEGO_TOKEN: "YOUR_FONTEGO_TOKEN",
+      },
+    },
+  },
+  {
+    name: "mcpemails",
+    title: "MCPEmails",
+    description:
+      "Read, search, draft, send and organize email in Gmail, Outlook / Microsoft 365 or any IMAP mailbox (iCloud, Yahoo, Fastmail, Zoho, custom domains) from your AI. Mail is fetched live for reads. Scheduled or approval-held sends can be stored temporarily. Inbox owners can require approval before sending. Official server run by MCPEmails. Hosted Streamable HTTP server at https://mcpemails.com/api/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in with dynamic client registration and PKCE, or a scoped MCPEmails API key as a Bearer token. An MCPEmails account is required (free plan for one inbox).",
+    icon: "https://mcpemails.com/icon.png",
+    homepage: "https://mcpemails.com/docs/raycast",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcpemails.com/api/mcp"],
+    },
+    remoteUrl: "https://mcpemails.com/api/mcp",
+  },
+  {
+    name: "flatinbox",
+    title: "FlatInbox",
+    description:
+      "FlatInbox is free business email on your own domain. Search and read your mail and its attachments, and draft replies that wait in your FlatInbox Drafts for you to check; it sends only if you turn sending on. Official server run by FlatInbox. Hosted Streamable HTTP server at https://flatinbox.com/mcp with OAuth 2.1 sign-in (client ID metadata documents, dynamic client registration and PKCE); a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A FlatInbox account is required.",
+    icon: "https://flatinbox.com/icons/icon-512.png",
+    homepage: "https://flatinbox.com/help/ai-assistants",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://flatinbox.com/mcp"],
+    },
+    remoteUrl: "https://flatinbox.com/mcp",
+  },
+  {
+    name: "kamai",
+    title: "Kamai",
+    description:
+      "Upload PDF plans; get rooms, areas, walls, doors, windows and plumbing fixtures. Measured takeoff tables and a marked-up PDF of each plan.",
+    icon: "https://kamai.io/brand/kamai-app-icon.png",
+    homepage: "https://kamai.io/developers/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.kamai.io/mcp"],
+    },
+    remoteUrl: "https://mcp.kamai.io/mcp",
+  },
+  {
+    name: "traceroot",
+    title: "traceroot",
+    description:
+      "Observability and evaluation data for your AI agents. Search and read traces and sessions, see what detectors found and which alerts fired, read dashboards, datasets and evaluation runs, and run read-only SQL over your project. 25 tools; your data is read-only and each connection reads one project. Official server run by traceroot. Hosted Streamable HTTP server at https://mcp.traceroot.ai/mcp with OAuth 2.1 sign-in (dynamic client registration and PKCE), no API key. Raycast connects directly over HTTP; other clients use the local mcp-remote proxy, which requires Node.js. A traceroot account is required; there is a free plan.",
+    icon: "https://raw.githubusercontent.com/traceroot-ai/traceroot-skills/main/assets/logo.png",
+    homepage: "https://traceroot.ai/docs/mcp/get-started",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.traceroot.ai/mcp"],
+    },
+    remoteUrl: "https://mcp.traceroot.ai/mcp",
+  },
+  {
+    name: "contrast",
+    title: "Contrast",
+    description:
+      "Connect data to Lakeserve and query it with SQL. Official server run by Contrast. Set up a warehouse, connect sources, run ingestion, search the catalog, and run read-only SQL. Hosted Streamable HTTP server at https://contrastdb.com/api/mcp with OAuth 2.0 sign-in (PKCE and dynamic client registration), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A Contrast account is required.",
+    icon: "https://contrastdb.com/contrast-app-icon.png",
+    homepage: "https://docs.contrastdb.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://contrastdb.com/api/mcp"],
+    },
+    remoteUrl: "https://contrastdb.com/api/mcp",
+  },
+  {
+    name: "linkedcamp",
+    title: "LinkedCamp",
+    description:
+      "Official MCP server for LinkedCamp. Run LinkedIn and email outreach from your AI assistant: campaigns, unified inbox, leads and analytics in 133 tools. Hosted Streamable HTTP server at https://mcp.linkedcamp.com/mcp with OAuth 2.1 sign-in (dynamic client registration and PKCE) or an API key in the X-Api-Key or Authorization: Bearer header. A LinkedCamp account on a plan with API access (Pro or Agency) and the Integrations permission is required. Raycast connects directly over HTTP; other clients use the local mcp-remote proxy, which requires Node.js. Docs: https://docs.linkedcamp.com/mcp/overview",
+    icon: "https://www.linkedcamp.com/mcp-icon-512.png",
+    homepage: "https://www.linkedcamp.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.linkedcamp.com/mcp"],
+    },
+    remoteUrl: "https://mcp.linkedcamp.com/mcp",
+  },
+  {
+    name: "leadsets",
+    title: "Leadsets",
+    description:
+      "Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Official MCP server for Leadsets: search people and companies, enrich records, verify work emails and scrape public company and careers pages. Hosted Streamable HTTP server at https://mcp.leadsets.ai with OAuth sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A Leadsets account is required; sign up free at https://www.leadsets.ai/signup for 1,000 free enrichments plus 100 free search records, no card. REST API: https://api.leadsets.ai/v1. Official MCP Registry: io.github.leadsets/leadsets.",
+    icon: "https://raw.githubusercontent.com/leadsets/leadsets-mcp/main/assets/logo-400.png",
+    homepage: "https://www.leadsets.ai",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.leadsets.ai"],
+    },
+    remoteUrl: "https://mcp.leadsets.ai",
+  },
+  {
+    name: "koalafix",
+    title: "KoalaFix",
+    description:
+      "One shared memory for your team's AI agents, and a check-in before each edit so they don't collide. Search what the team already knows, save team decisions, and see who is working on what, across Claude Code, Codex, Cursor, ChatGPT and any other MCP client. Official server run by KoalaFix. Hosted Streamable HTTP server at https://mcp.koalafix.com/mcp with OAuth 2.1 sign-in (dynamic client registration and PKCE), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A KoalaFix account is required; there is a free plan for up to 10 people.",
+    icon: "https://raw.githubusercontent.com/KoalaFix/koalafix-connect/main/plugins/koalafix/assets/koalafix-512.png",
+    homepage: "https://www.koalafix.com/mcp-server",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.koalafix.com/mcp"],
+    },
+    remoteUrl: "https://mcp.koalafix.com/mcp",
+  },
+  {
     name: "reui",
     title: "ReUI",
     description:
@@ -7553,7 +7803,7 @@ export const COMMUNITY_ENTRIES: RegistryEntry[] = [
     name: "zeroai",
     title: "ZeroAi MCP",
     description:
-      "Read-only catalog of the ZeroAi storefront: search AI membership and CDK products, check stock, and get a purchase link; it does not place orders or take payment. Subscription warranty applies; account bans are not covered. Local stdio server, MIT, no API key. Install: npx -y github:shaodianzuo-code/zeroai-mcp",
+      "Read-only catalog of the ZeroAi storefront: search AI membership and CDK products, check stock, and get a purchase link; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans. Local stdio server, MIT, no API key. Install: npx -y github:shaodianzuo-code/zeroai-mcp",
     icon: "https://avatars.githubusercontent.com/u/363474303?s=200&v=4",
     homepage: "https://github.com/shaodianzuo-code/zeroai-mcp",
     configuration: {
