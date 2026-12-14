@@ -1,5 +1,29 @@
 # Model Context Protocol Registry Changelog
 
+## [Add BLIA MCP Server] - 2026-12-14
+
+- Add BLIA to the official registry: checking account terms as Canadian banks and financial institutions publish them, dated (monthly fees and waivers, transaction limits, e-Transfer and ATM fees, welcome offers, announced changes). Read-only. Hosted Streamable HTTP server at https://mcp.bliahub.com/mcp with no sign-up, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
+## [Add Capgo MCP Server] - 2026-12-14
+
+- Add Capgo to the official registry: manage Capacitor live updates, channels, rollouts, devices and native builds. Hosted Streamable HTTP server at https://api.capgo.app/mcp with OAuth sign-in, a direct HTTP connection in Raycast and `npx @capgo/cli mcp` as the local fallback for other clients.
+
+## [Add Blaze AI MCP Server] - 2026-12-14
+
+- Add Blaze AI to the official registry: small-business marketing that writes posts in your brand, adds your photos or makes graphics and short videos, and schedules posts to Instagram, Facebook, LinkedIn, X, Threads, Bluesky and Google Business Profile. Hosted Streamable HTTP server at https://dfy.blaze.ai/mcp with OAuth sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
+## [Add GWIX MCP Server] - 2026-12-14
+
+- Add GWIX to the official registry: curated market intelligence with citations on pay, hiring demand, company, occupation, workforce and government economic data for over 240 countries. Hosted Streamable HTTP server at https://api.gwix.ai/mcp with OAuth sign-in or an API key, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
+## [Add Mamba Labs GTM Suite MCP] - 2026-12-14
+
+- Add Mamba Labs GTM Suite MCP to the community registry: One server exposing twenty one account-intelligence actors on Apify as tools: identity, firmographics, social presence, hiring, tech stack, job boards, funding, change feed, LinkedIn, signals, ICP scoring, and more. Local stdio server via `npx -y @mambalabsdev/mcp-gtm-suite` with your own Apify API token.
+
+## [Add Itsha MCP Server] - 2026-12-14
+
+- Add Itsha to the official registry: read, add and update to-do lists, reminders, notes, planners, trackers and documents in an Itsha workspace. Hosted Streamable HTTP server at https://itsha.com/mcp with OAuth 2.1 sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
+
 ## [Add Homelo MCP Server] - 2026-12-13
 
 - Add Homelo to the official registry: search rooms, flat shares and apartments across Europe in any language and, when you allow it, manage your listings, messages, viewings and applications. Hosted Streamable HTTP server at https://homelo.app/api/mcp with OAuth sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. Free to use.

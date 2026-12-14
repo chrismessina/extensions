@@ -8,6 +8,68 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "blia",
+    title: "BLIA - Bank Product Terms",
+    description:
+      "Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today. Ask about checking accounts at Canadian banks and financial institutions: monthly fees and the balances that waive them, transaction limits, Interac e-Transfer and ATM fees, welcome offers and announced changes, each with the date it takes effect. Official server run by BLIA. Hosted Streamable HTTP server at https://mcp.bliahub.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; no sign-up or API key. Free tier, rate-limited.",
+    icon: "https://www.bliahub.com/blia-icon-512.png",
+    homepage: "https://www.bliahub.com/mcp-guide.html",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.bliahub.com/mcp"],
+    },
+    remoteUrl: "https://mcp.bliahub.com/mcp",
+  },
+  {
+    name: "capgo",
+    title: "Capgo",
+    description:
+      "Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. Hosted Streamable HTTP server at `https://api.capgo.app/mcp` with OAuth sign-in, plus a local stdio server via `npx @capgo/cli mcp`.",
+    icon: "https://capgo.app/apple-touch-icon.png",
+    homepage: "https://capgo.app/docs/ai/mcp/",
+    configuration: { command: "npx", args: ["@capgo/cli@latest", "mcp"] },
+    remoteUrl: "https://api.capgo.app/mcp",
+  },
+  {
+    name: "blaze-ai",
+    title: "Blaze AI",
+    description:
+      "Marketing for small businesses: your assistant reads your business and Brand Kit, writes posts in your voice, adds your photos or makes a graphic or short video from one, and schedules posts to Instagram, Facebook, LinkedIn, X, Threads, Bluesky and your Google Business Profile once you approve them. It can also read results and suggest what to post next. Official server run by Blaze. Hosted Streamable HTTP server at https://dfy.blaze.ai/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration). A Blaze account is required; the Free plan is free forever.",
+    icon: "https://dfy.blaze.ai/mcp-icon.png",
+    homepage: "https://www.blaze.ai/mcp?utm_source=raycast&utm_medium=directory&utm_campaign=raycast-mcp-registry",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://dfy.blaze.ai/mcp"],
+    },
+    remoteUrl: "https://dfy.blaze.ai/mcp",
+  },
+  {
+    name: "gwix",
+    title: "GWIX",
+    description:
+      "Curated market intelligence for AI with citations: pay, hiring demand, company, occupation, workforce and government economic data for over 240 countries and major territories. Every answer carries its source, data release, sample size and a citation. 28 read-only tools. Official server run by GWIX. Hosted Streamable HTTP server at https://api.gwix.ai/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration), or a GWIX API key as a Bearer token. A GWIX account is required; a free sample with no account is at https://api.gwix.ai/mcp/sample.",
+    icon: "https://raw.githubusercontent.com/GWIX-ai/gwix-mcp/main/assets/logo.png",
+    homepage: "https://gwix.ai/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://api.gwix.ai/mcp"],
+    },
+    remoteUrl: "https://api.gwix.ai/mcp",
+  },
+  {
+    name: "itsha",
+    title: "Itsha",
+    description:
+      "Read, add and update your Itsha to-do and shopping lists, reminders, notes, planners, habit and budget trackers, timers, documents and flowcharts from your AI assistant; connected apps never delete. Official server run by Itsha. Hosted Streamable HTTP server at https://itsha.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration and client ID metadata documents). An Itsha account is required; free accounts can connect.",
+    icon: "https://itsha.com/itsha-icon-512.png",
+    homepage: "https://itsha.com/mcp/docs",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://itsha.com/mcp"],
+    },
+    remoteUrl: "https://itsha.com/mcp",
+  },
+  {
     name: "homelo",
     title: "Homelo",
     description:
@@ -7968,6 +8030,22 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
 ];
 
 export const COMMUNITY_ENTRIES: RegistryEntry[] = [
+  {
+    name: "mambalabs-gtm-suite",
+    title: "Mamba Labs GTM Suite MCP",
+    description:
+      "One server exposing twenty one account-intelligence actors on Apify as tools: identity, firmographics, social presence, hiring, tech stack, job boards, funding, change feed, LinkedIn, signals, ICP scoring, and more. Local stdio server from npm; needs your own Apify API token (APIFY_TOKEN). MIT, by Mamba Labs.",
+    icon: "https://avatars.githubusercontent.com/u/289610954?s=200&v=4",
+    homepage: "https://github.com/mambalabsdev/mcp-gtm-suite",
+    apiKeyUrl: "https://console.apify.com/account/integrations",
+    configuration: {
+      command: "npx",
+      args: ["-y", "@mambalabsdev/mcp-gtm-suite"],
+      env: {
+        APIFY_TOKEN: "YOUR_APIFY_TOKEN",
+      },
+    },
+  },
   {
     name: "zeroai",
     title: "ZeroAi MCP",
