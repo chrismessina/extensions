@@ -8,6 +8,19 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "lead-scorer",
+    title: "Lead Scorer",
+    description:
+      "Monitor posts and comments, schedule approved LinkedIn content, score prospects and track sales opportunities in a Lead Scorer workspace. Connect the hosted MCP server with OAuth.",
+    icon: "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/main/plugins/lead-scorer-outreach/assets/logo.png",
+    homepage: "https://lead-scorer.com/mcp-server",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.lead-scorer.com/mcp"],
+    },
+    remoteUrl: "https://mcp.lead-scorer.com/mcp",
+  },
+  {
     name: "zebracat",
     title: "Zebracat",
     description:
@@ -8501,6 +8514,19 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
       args: ["-y", "mcp-remote", "https://weeny.cloud/mcp"],
     },
     remoteUrl: "https://weeny.cloud/mcp",
+  },
+  {
+    name: "sinapsi-wiki",
+    title: "Sinapsi.wiki",
+    description:
+      "Verified public wikis for your AI assistant: answers cite the exact section they come from and show what has already been tested and failed. 13 public wikis, including prediction markets, GDPR damages case law, CTF cryptography, research mathematics, MCP engineering and AI search. Hosted Streamable HTTP server, no sign-in or API key for the public wikis.",
+    icon: "https://avatars.githubusercontent.com/u/367070357?v=4",
+    homepage: "https://sinapsi.wiki/docs/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://sinapsi.wiki/mcp/hub/"],
+    },
+    remoteUrl: "https://sinapsi.wiki/mcp/hub/",
   },
   {
     name: "dramapilot",
