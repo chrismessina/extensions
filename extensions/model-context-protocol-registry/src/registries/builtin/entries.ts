@@ -8,6 +8,71 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "storemundi",
+    title: "StoreMundi",
+    description:
+      "Search European ecommerce stores by country, platform (Shopify, WooCommerce, Magento), technology and business signals. Compare platform adoption, enrich domains, find similar stores and track platform or tool changes. Official StoreMundi server with 31 tools. Hosted Streamable HTTP with OAuth 2.1 sign-in (PKCE and dynamic client registration); Raycast connects directly, and other clients can use the mcp-remote proxy with Node.js. A StoreMundi account is required; plan limits apply to retrieval and exports.",
+    icon: "https://storemundi.eu/favicon.svg",
+    homepage: "https://storemundi.eu/api-docs/mcp/",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://storemundi.eu/mcp"],
+    },
+    remoteUrl: "https://storemundi.eu/mcp",
+  },
+  {
+    name: "valuecase",
+    title: "Valuecase",
+    description:
+      "Create and manage customer onboarding portals and digital sales rooms from your AI assistant: build Spaces from templates, edit content, update action plan tasks, and read form submissions and comments. Official server run by Valuecase. Hosted Streamable HTTP server at https://mcp.valuecase.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth sign-in with a Valuecase account (dynamic client registration). Start with a 14-day free trial, no credit card required.",
+    icon: "https://mcp.valuecase.com/logo.png",
+    homepage: "https://www.valuecase.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.valuecase.com/mcp"],
+    },
+    remoteUrl: "https://mcp.valuecase.com/mcp",
+  },
+  {
+    name: "commentwatchdog",
+    title: "CommentWatchDog",
+    description:
+      "Moderate comments and DMs on your Instagram accounts and Facebook Pages by asking: hide or delete spam comments on posts and ads, build comment-to-DM automations and set up AI agents that answer comments and DMs. Going live, sending and deleting wait for your yes. Official server run by CommentWatchDog, working through the official Meta API. Hosted Streamable HTTP server at https://app.commentwatchdog.com/api/mcp with OAuth sign-in (dynamic client registration), a direct HTTP connection in Raycast and an mcp-remote fallback for other clients. A CommentWatchDog account (free trial available) with a connected Instagram professional account or Facebook Page is required.",
+    icon: "https://app.commentwatchdog.com/icons/icon-512.png",
+    homepage: "https://commentwatchdog.com/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://app.commentwatchdog.com/api/mcp"],
+    },
+    remoteUrl: "https://app.commentwatchdog.com/api/mcp",
+  },
+  {
+    name: "thrivedesk",
+    title: "ThriveDesk",
+    description:
+      "Search, reply, tag, assign and report on ThriveDesk help desk conversations from your AI assistant. ThriveDesk is a help desk and shared inbox for small and growing teams. Official server run by ThriveDesk. Hosted Streamable HTTP server at https://mcp.thrivedesk.com with OAuth 2.1 sign-in (dynamic client registration), no API key; a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A ThriveDesk account on the Standard or Unlimited plan is required.",
+    icon: "https://raw.githubusercontent.com/thrivedesk/thrivedesk-mcp/main/assets/logo.png",
+    homepage: "https://help.thrivedesk.com/en/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.thrivedesk.com"],
+    },
+    remoteUrl: "https://mcp.thrivedesk.com",
+  },
+  {
+    name: "tickertiles",
+    title: "TickerTiles",
+    description:
+      "Ask why a US stock moved and get TickerTiles' own explanation of the day's notable moves with a dated link to the numbers, see how much of a stock's move on any session was the market, its sector or the company, check where a stock or fund stands technically as of the last close, and build your own TickerTiles watchlists and dashboards by asking (they show in the TickerTiles iPhone app within seconds). No prices or live data in chat, no trading, no brokerage access. Official server run by TickerTiles. Hosted Streamable HTTP server at https://mcp.tickertiles.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration and client ID metadata documents) with Apple, Google or a TickerTiles email and password. A free TickerTiles account is enough; one is made as you sign in with Apple or Google.",
+    icon: "https://mcp.tickertiles.com/icon-512.png",
+    homepage: "https://tickertiles.com/?ref=raycast",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.tickertiles.com/mcp"],
+    },
+    remoteUrl: "https://mcp.tickertiles.com/mcp",
+  },
+  {
     name: "touchdrop-b2b-postcards",
     title: "TouchDrop B2B Postcards",
     description:
@@ -2336,7 +2401,7 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     name: "keenable",
     title: "Keenable",
     description:
-      "Web search and page fetch for AI agents, official server run by Keenable. search_web_pages returns ranked results with snippets and publish dates, fetch_page_content returns any page as clean markdown, and get_billing shows per-call prices. Hosted Streamable HTTP server at https://api.keenable.ai/mcp with a direct HTTP connection in Raycast and the official @keenable/mcp stdio bridge for other clients. Replace YOUR_KEENABLE_API_KEY with a key from app.keenable.ai (free tier: 100,000 requests a month), or remove it to use the shared keyless tier of 1,000 requests an hour per IP.",
+      "Web search and page fetch for AI agents, official server run by Keenable. search_web_pages returns ranked results with snippets and publish dates, fetch_page_content returns any page as clean markdown, and get_billing shows per-call prices. Hosted Streamable HTTP server at https://api.keenable.ai/mcp with a direct HTTP connection in Raycast and the official @keenable/mcp stdio bridge for other clients. Replace YOUR_KEENABLE_API_KEY with a key from app.keenable.ai (free tier: 100,000 requests a month), or remove it to use keyless access, which is rate-limited per IP.",
     icon: "https://github.com/keenableai.png",
     homepage: "https://docs.keenable.ai/mcp-server",
     configuration: {
@@ -3750,7 +3815,7 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     name: "alexein-ai",
     title: "Alexein AI",
     description:
-      "Your personal memory, shared across your AI tools: connect the same memory to Raycast, Claude, ChatGPT, Cursor, Copilot and others, and what you tell one carries over to the rest, together with what you connect to Alexein, such as Slack, GitHub and email. Search what you told it before, save new facts, open saved memories and run routines. Hosted Streamable HTTP server with OAuth 2.1 sign-in (dynamic client registration and PKCE); an Alexein account is required. Raycast connects directly over HTTP; other clients use the local mcp-remote proxy, which requires Node.js.",
+      "Memory layer for your AI agents, your apps, and you. Connect the same memory to Raycast, Claude, ChatGPT, Cursor, Copilot and others, and what you tell one carries over to the rest, together with what you connect to Alexein, such as Slack, GitHub and email. Search what you told it before, save new facts and open saved memories. Hosted Streamable HTTP server with OAuth 2.1 sign-in (dynamic client registration and PKCE); an Alexein account is required. Raycast connects directly over HTTP; other clients use the local mcp-remote proxy, which requires Node.js.",
     icon: "https://alexein.ai/apple-icon.png",
     homepage: "https://docs.alexein.ai",
     configuration: {
@@ -5445,19 +5510,6 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     remoteUrl: "https://csolar.com.br/mcp",
   },
   {
-    name: "datacircle",
-    title: "Datacircle",
-    description:
-      "Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.",
-    icon: "https://datacircle.dev/favicon.png",
-    homepage: "https://datacircle.dev/docs/mcp",
-    configuration: {
-      command: "npx",
-      args: ["-y", "mcp-remote", "https://api.datacircle.dev/mcp"],
-    },
-    remoteUrl: "https://api.datacircle.dev/mcp",
-  },
-  {
     name: "databricks-field-guide",
     title: "Databricks Field Guide",
     description:
@@ -6077,6 +6129,19 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
       args: ["-y", "mcp-remote", "https://account.ismscopilot.com/v1/account/mcp"],
     },
     remoteUrl: "https://account.ismscopilot.com/v1/account/mcp",
+  },
+  {
+    name: "infracircle",
+    title: "infracircle",
+    description:
+      "Find the best bare metal servers among the dedicated servers of thousands of providers. Say what you need (CPU cores, RAM, storage, a budget a month, countries) and get the best value first, each server with its price a month, its provider's rating and its order page. Look up a provider too: its reviews, its SLA, its outages in the last 90 days and its servers in stock. Read-only remote Streamable HTTP server at https://infracircle.dev/mcp; no sign-in, no API key.",
+    icon: "https://infracircle.dev/favicon-48.png",
+    homepage: "https://infracircle.dev/docs/mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://infracircle.dev/mcp"],
+    },
+    remoteUrl: "https://infracircle.dev/mcp",
   },
   {
     name: "insertchat",
