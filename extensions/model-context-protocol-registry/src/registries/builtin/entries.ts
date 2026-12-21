@@ -8,6 +8,32 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "grades",
+    title: "Grades.com Reviews MCP",
+    description:
+      "Official MCP server for Grades.com, review management for businesses, multi-location brands and agencies. Read and search reviews from Google, Facebook, Trustpilot and other review sites, draft replies in the business's voice that are saved or posted only after you confirm them, send review requests, and check AI Reputation: what ChatGPT, Gemini, Perplexity and Claude say about the business and which sites they cite. Hosted Streamable HTTP server at https://mcp.grades.com/mcp with OAuth 2.1 sign-in (PKCE and dynamic client registration), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. A Grades.com account is required. Docs: https://www.grades.com/product/reviews-mcp",
+    icon: "https://www.grades.com/icon-96.png",
+    homepage: "https://www.grades.com/product/reviews-mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://mcp.grades.com/mcp"],
+    },
+    remoteUrl: "https://mcp.grades.com/mcp",
+  },
+  {
+    name: "adbanana",
+    title: "AdBanana",
+    description:
+      "Make AI fashion photoshoots and virtual try-on pictures from your product photos: AI model photos in a pose kit of catalog shots, AI product photos, AI ad creatives and banners, product videos, model and background changes, and marketplace-ready sizes for Amazon, Flipkart, Myntra and Ajio. Paid steps spend credits from your AdBanana workspace and report the cost first. Official server run by AdBanana. Hosted Streamable HTTP server at https://api.adbanana.co/v1/mcp with OAuth 2.1 sign-in (PKCE and dynamic client registration), no API key to paste; a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. An AdBanana account is required; free to sign up.",
+    icon: "https://adbanana.co/adbanana-logo-512.png",
+    homepage: "https://adbanana.co/developers",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://api.adbanana.co/v1/mcp"],
+    },
+    remoteUrl: "https://api.adbanana.co/v1/mcp",
+  },
+  {
     name: "storemundi",
     title: "StoreMundi",
     description:
