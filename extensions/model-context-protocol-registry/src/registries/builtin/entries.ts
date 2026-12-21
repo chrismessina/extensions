@@ -8,6 +8,32 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "darwin-income",
+    title: "DARWIN Income MCP",
+    description:
+      "Pay-per-call x402 MCP server (17 tools): scam and drainer fingerprint scans, EVM address risk digests, bug-bounty scope intel, exchange API-shape digests and weekly-refreshed fingerprint packs. Hosted Streamable HTTP at https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp with HTTP402 billing in USDC on Base; no API key, anonymous calls work. Official registry io.github.ryder777777/darwin-income-mcp.",
+    icon: "https://darwin-omega-wealth-swarm-grj8.onrender.com/logo.png",
+    homepage: "https://darwin-omega-wealth-swarm-grj8.onrender.com",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp"],
+    },
+    remoteUrl: "https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp",
+  },
+  {
+    name: "searswilliam-healthcare-costs",
+    title: "Sears William U.S. Healthcare Costs",
+    description:
+      "Look up published U.S. healthcare cost data from your AI assistant: drug prices (CMS NADAC, Cost Plus Drugs, Medicare negotiated prices), Medicare procedure costs, hospital profiles, HealthCare.gov hospital networks and Medicare Advantage denial rates. 13 read-only tools; it never changes anything. Official server run by searswilliam.com. Hosted Streamable HTTP server at https://searswilliam.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. Free, no account or API key needed.",
+    icon: "https://searswilliam.com/icons/searswilliam-logo-512.png",
+    homepage: "https://github.com/searswilliam/healthcare-costs-mcp",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://searswilliam.com/mcp"],
+    },
+    remoteUrl: "https://searswilliam.com/mcp",
+  },
+  {
     name: "grades",
     title: "Grades.com Reviews MCP",
     description:
